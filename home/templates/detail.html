@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% load humanize %}
+{% block title %}{{product.name}} - Trang chi tiết{% endblock %}
+
+{% block content %}
+<img src = "{{ product.image.url }}" alt = "{{product.name}}">
+<p> {{product.name}} </p>
+<p>{{ product.price | intcomma }} đ</p>
+<p> Xuất xứ: {{ product.origin }}</p>
+<p>Đã bán: {{ sold_quantity }}</p>
+{% endblock %}

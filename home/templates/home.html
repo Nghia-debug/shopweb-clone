@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Trang chủ{% endblock %}
+
+{% block content %}
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-4">
+            <img src="{% static 'images/logo.png' %}" alt="logo" class = "responsive-img" style = "max-height: 150px">
+        </div>
+        <div class="col-sm-6">
+            <h1>TEKY ACADEMY</h1>
+            <p>TE-C-PA-1518-2023LTWD-0008</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
